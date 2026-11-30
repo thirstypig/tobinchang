@@ -8,3 +8,6 @@ node_modules/
 MASTER-PORTS.md
 PORTS.md
 README.md
+
+# Local secrets. Never commit.
+.env
