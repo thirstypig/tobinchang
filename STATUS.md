@@ -1,6 +1,6 @@
 # STATUS — tobinchang
 
-**Last updated:** 2026-11-11
+**Last updated:** 2026-12-23
 
 ## One-line description
 Placeholder personal site for Tobin Chang, plus an operator's manual showing him how to build and run the site himself.
@@ -23,6 +23,7 @@ Placeholder personal site for Tobin Chang, plus an operator's manual showing him
 - Repo: github.com/thirstypig/tobinchang
 
 ## Shipped (last 60 days)
+- 2026-12-23: Google Analytics 4 (G-K08206PCFP) on both pages, with a one-line note at the bottom of each page saying the site uses it. Google signals is on.
 - Nothing in the window. Last commit: 2026-07-31.
 - For context, everything landed on 2026-07-31: placeholder front page and manual, theme toggle, ideas panel, links to the family sites, the domain-handover note, and a link to jameschang.co/now.
 
@@ -40,4 +41,5 @@ Placeholder personal site for Tobin Chang, plus an operator's manual showing him
   2. Transfer the domain and hosting to Tobin when he's ready (no date set).
 
 ## Decisions changed recently
+- 2026-12-23: The site now counts visits with Google Analytics 4. Why: Uncle Jimmy wanted analytics across all the family sites. Every page says so in a note at the bottom.
 - None recorded.
